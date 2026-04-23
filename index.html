@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>K.P. Salão de Beleza</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Cinzel:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════
+       HEADER
+  ════════════════════════════════════ -->
+  <header>
+    <div class="brand">
+      <!--
+        ┌─────────────────────────────────────────────────────────┐
+        │  LOGO — substitua o src pelo caminho da sua logo KP     │
+        │  Exemplo: src="assets/logo-kp.png"                      │
+        └─────────────────────────────────────────────────────────┘
+      -->
+      <img
+        class="brand-logo-img"
+        src="Captura_de_tela_2026-04-23_154710.png"
+        alt="Kleber Pinto Salão e Barbearia"
+        onerror="this.style.display='none'; document.getElementById('fallback-logo').style.display='flex';"
+      />
+      <!-- Fallback caso a imagem não carregue -->
+      <div class="brand-logo-fallback" id="fallback-logo">KP</div>
+
+      <div class="brand-text">
+        <h1>Kleber Pinto</h1>
+        <p><span class="status-dot"></span>Salão de Beleza e Barbearia · Agendamento</p>
+      </div>
+    </div>
+    <div class="header-divider"></div>
+  </header>
+
+  <!-- ═══════════════════════════════════
+       BARRA DE PROGRESSO
+  ════════════════════════════════════ -->
+  <div class="progress-bar">
+    <div class="progress-track">
+      <div class="progress-fill" id="progressFill" style="width: 0%"></div>
+    </div>
+    <div class="progress-label">
+      <span id="progressStep">Início</span>
+      <span id="progressPct">0%</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════
+       ÁREA DO CHAT
+  ════════════════════════════════════ -->
+  <div id="chat"></div>
+
+  <!-- ═══════════════════════════════════
+       BARRA INFERIOR
+  ════════════════════════════════════ -->
+  <div class="restart-bar">
+    <button class="restart-btn" onclick="restartFlow()">
+      ↺ Novo agendamento
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
